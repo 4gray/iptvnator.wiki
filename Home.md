@@ -1,8 +1,8 @@
-Welcome to the iptvnator wiki!
+Welcome to the IPTVnator wiki!
 
 ### Contribution
 
-* How to translate the app to a new language
+* [How to translate the application to a new language](https://github.com/4gray/iptvnator/wiki/Add-new-localization)
 
 ### FAQ
 * Can not upload playlist by URL
