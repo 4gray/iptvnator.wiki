@@ -1,4 +1,4 @@
-This page explains the process of adding a new translation to the IPTVnator.
+This page explains the process of adding a new language translation to the IPTVnator.
 
 1. Fork the repository
 2. Clone the repository to your local machine
